@@ -1,5 +1,5 @@
--- CYKL · REINICIAR O BANCO DE DESENVOLVIMENTO
--- ATENÇÃO: apaga TODAS as tabelas e dados do CYKL (users, categories, donations, requests).
+-- Pexos · REINICIAR O BANCO DE DESENVOLVIMENTO
+-- ATENÇÃO: apaga TODAS as tabelas e dados do Pexos (users, categories, donations, requests).
 -- Use só em projeto de teste. Depois, rode as 3 migrações na ordem (001, 002, 003).
 -- Contas já criadas em Authentication continuam existindo, mas ficam sem perfil: após rodar a 001,
 -- execute o bloco "BACKFILL" abaixo (ou apague os usuários de teste em Authentication > Users).

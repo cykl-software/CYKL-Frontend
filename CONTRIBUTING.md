@@ -4,7 +4,7 @@
 
 # Contribuindo com o projeto
 
-Obrigado pelo interesse em contribuir com o **CYKL**! Este é um sistema de gestão de estoque focado em produtividade e excelência técnica. Este documento descreve as regras, padrões e fluxo que devem ser seguidos ao contribuir com o projeto.
+Obrigado pelo interesse em contribuir com o **Pexos**! Este é um sistema de gestão de estoque focado em produtividade e excelência técnica. Este documento descreve as regras, padrões e fluxo que devem ser seguidos ao contribuir com o projeto.
 
 > 📖 **Antes de contribuir**, leia o [README.md](README) para entender a arquitetura do projeto, as tecnologias utilizadas e a estrutura de pastas. Consulte também o `package.json` para verificar as versões e dependências utilizadas, e o `.nvmrc` para garantir que está utilizando a versão correta do Node.js.
 ---
@@ -164,10 +164,10 @@ Como todas as suas branches devem partir da `dev`, siga os passos abaixo após o
 - Opção 1:
 ```bash
 # 1. Clone o repositório apontando para a branch dev
-git clone -b dev https://github.com/cykl-software/CYKL-Frontend.git
+git clone -b dev https://github.com/Pexos-software/Pexos-Frontend.git
 
 # 2. Acesse a pasta do projeto
-cd cykl-Frontend
+cd Pexos-Frontend
 
 # 3. Confirme que está na branch dev
 git branch
@@ -180,10 +180,10 @@ git checkout -b feat/nome-da-sua-feature
 - Opção 2:
 ```bash
 # 1. Clone o repositório normalmente
-git clone https://github.com/cykl-software/CYKL-Frontend.git
+git clone https://github.com/Pexos-software/Pexos-Frontend.git
 
 # 2. Acesse a pasta do projeto
-cd cykl-Frontend
+cd Pexos-Frontend
 
 # 3. Mude para a branch dev
 git checkout dev

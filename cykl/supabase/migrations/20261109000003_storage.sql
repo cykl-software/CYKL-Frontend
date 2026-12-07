@@ -1,4 +1,4 @@
--- CYKL · Imagens dos anúncios (RF015) — bucket público, escrita restrita à pasta do próprio usuário
+-- Pexos · Imagens dos anúncios (RF015) — bucket público, escrita restrita à pasta do próprio usuário
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values ('donation-images', 'donation-images', true, 2097152, array['image/jpeg','image/png','image/webp'])
 on conflict (id) do nothing;

@@ -1,4 +1,4 @@
-# CYKL
+# Pexos
 
 Plataforma web que conecta pessoas por meio da doação de itens: quem tem algo para doar anuncia, quem precisa solicita, e o responsável pelo anúncio decide. MVP da disciplina Projeto Integração Social IV.
 

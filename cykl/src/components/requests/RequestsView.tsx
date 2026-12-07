@@ -167,7 +167,7 @@ function ContactModal({ requestId, onClose }: { requestId: string; onClose: () =
     <Modal title="Contato para a retirada" onClose={onClose}>
       {loading ? <LoadingState /> : error ? <Alert kind="error">{error}</Alert> : data && (
         <div className="space-y-3 text-sm">
-          <p className="text-ink-soft">Combinem a retirada diretamente. O CYKL não faz entrega nem transporte.</p>
+          <p className="text-ink-soft">Combinem a retirada diretamente. O Pexos não faz entrega nem transporte.</p>
           <dl className="space-y-2 rounded-lg bg-paper p-3">
             <div><dt className="text-xs text-ink-soft">Nome</dt><dd className="font-semibold">{data.name}</dd></div>
             <div><dt className="text-xs text-ink-soft">E-mail</dt><dd><a className="font-semibold text-brand-700 underline" href={`mailto:${data.email}`}>{data.email}</a></dd></div>

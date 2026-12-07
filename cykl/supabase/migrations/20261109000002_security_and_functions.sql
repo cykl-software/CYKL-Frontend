@@ -1,5 +1,5 @@
 -- (Reexecutável: pode ser rodado mais de uma vez sem erro.)
--- CYKL · Etapa 3 · RLS, permissões por coluna e funções de negócio (RPC)
+-- Pexos · Etapa 3 · RLS, permissões por coluna e funções de negócio (RPC)
 -- Regra geral: o cliente NUNCA altera estados diretamente. Toda transição passa por função
 -- SECURITY DEFINER que valida regras e trava o anúncio (SELECT ... FOR UPDATE).
 

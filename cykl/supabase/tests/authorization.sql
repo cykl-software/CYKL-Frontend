@@ -1,4 +1,4 @@
--- CYKL · Testes de autorização e regras de negócio (SQL)
+-- Pexos · Testes de autorização e regras de negócio (SQL)
 -- Como rodar: cole no SQL Editor do Supabase (papel postgres) APÓS aplicar as migrações.
 -- Tudo roda numa transação e termina com ROLLBACK: nada é gravado. Cada teste imprime "OK Tn";
 -- qualquer falha interrompe o script com uma mensagem "FALHOU".

@@ -1,4 +1,4 @@
-// CYKL · Teste de concorrência (RN018 / RNF015): duas aprovações simultâneas no mesmo anúncio.
+// Pexos · Teste de concorrência (RN018 / RNF015): duas aprovações simultâneas no mesmo anúncio.
 // Requer: migrações aplicadas, confirmação de e-mail DESATIVADA e `npm install` feito.
 // Uso: SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... node supabase/tests/concurrency.mjs
 import { createClient } from '@supabase/supabase-js';
@@ -14,7 +14,7 @@ const newClient = () => createClient(url, key, { auth: { persistSession: false }
 async function user(label) {
   const c = newClient();
   const { data, error } = await c.auth.signUp({
-    email: `cykl-${label}-${run}@example.com`, password, options: { data: { name: `Teste ${label}` } },
+    email: `Pexos-${label}-${run}@example.com`, password, options: { data: { name: `Teste ${label}` } },
   });
   if (error) throw error;
   if (!data.session) throw new Error('Sem sessão: desative a confirmação de e-mail no Supabase.');

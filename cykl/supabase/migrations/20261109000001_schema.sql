@@ -1,4 +1,4 @@
--- CYKL · Etapa 3 · Esquema (tabelas, índices, triggers)
+-- Pexos · Etapa 3 · Esquema (tabelas, índices, triggers)
 -- Entidades do Plano Técnico: users, categories, donations, requests.
 -- Extra justificado: donations.deleted_at (exclusão lógica, preserva histórico — RN028).
 
