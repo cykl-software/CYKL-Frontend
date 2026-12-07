@@ -24,7 +24,7 @@ Plataforma web que conecta pessoas por meio da doação de itens: quem tem algo 
 
 ```bash
 npm install
-cp .env.example .env        # preencha VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY
+cp .env.example .env        # preencha NEXT_PUBLIC_SUPABASE_URL e NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
 npm run dev                 # http://localhost:5173
 ```
 
