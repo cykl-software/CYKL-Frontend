@@ -1,13 +1,21 @@
 import { Link } from 'react-router-dom';
 
-export default function Logo({ light = false }: { light?: boolean }) {
+interface LogoProps {
+  light?: boolean;
+  className?: string;
+}
+
+export default function Logo({ light = false, className = 'h-8 w-auto' }: LogoProps) {
   return (
-    <Link to="/" aria-label="CYKL, página inicial" className="inline-flex items-center gap-2">
-      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
-        <rect width="32" height="32" rx="8" fill={light ? '#f2b632' : '#145c46'} />
-        <path d="M21 11a7 7 0 1 0 0 10" fill="none" stroke={light ? '#0b3a2d' : '#f2b632'} strokeWidth="3.2" strokeLinecap="round" />
-      </svg>
-      <span className={`font-display text-2xl font-bold tracking-tight ${light ? 'text-white' : 'text-white'}`}>CYKL</span>
+    <Link to="/" className="inline-flex items-center gap-2 focus-visible:rounded-md" aria-label="Pexos — Página inicial">
+      {light ? (
+        <>
+          <img src="/Pexos-Simbolo.png" alt="" className={className} />
+          <img src="/Logo-Texto-Branco.png" alt="Pexos" className="h-5 w-auto" />
+        </>
+      ) : (
+        <img src="/Logo-Pexos.png" alt="Pexos" className={className} />
+      )}
     </Link>
   );
 }

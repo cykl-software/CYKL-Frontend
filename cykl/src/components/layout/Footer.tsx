@@ -26,7 +26,7 @@ export default function Footer() {
           </p>
         </div>
       </div>
-      <div className="border-t border-brand-800 py-4 text-center text-xs text-brand-200">© {new Date().getFullYear()} CYKL</div>
+      <div className="border-t border-brand-800 py-4 text-center text-xs text-brand-200">© {new Date().getFullYear()} Pexos</div>
     </footer>
   );
 }

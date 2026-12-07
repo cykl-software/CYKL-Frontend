@@ -1,18 +1,34 @@
-/** Paleta própria do CYKL: verde-floresta (confiança/sustentabilidade) + ouro-mel (ação/solidariedade). */
+/** Paleta própria da Pexos: azul-marinho (#000D42), azul-royal (#0D44A3), azul-médio (#107BCE), ciano (#00A1FD) e cinza-claro (#EEEEEE). */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       colors: {
-        brand: { 50: '#eef7f3', 100: '#d5ece2', 200: '#abd8c6', 500: '#2f8a6b', 600: '#1f7358', 700: '#145c46', 800: '#0f4a39', 900: '#0b3a2d' },
-        honey: { 300: '#f7cf6b', 400: '#f2b632', 500: '#e0a01a' },
-        ink: { DEFAULT: '#1c2a25', soft: '#51625b' },
-        paper: '#f5f7f4',
-        line: '#dde4df',
+        brand: {
+          50: '#eef7ff',
+          100: '#d9eeff',
+          200: '#b3ddff',
+          500: '#00A1FD',
+          600: '#107BCE',
+          700: '#0D44A3',
+          800: '#072d70',
+          900: '#000D42',
+        },
+        honey: {
+          300: '#33b4fe',
+          400: '#00A1FD',
+          500: '#107BCE',
+        },
+        ink: {
+          DEFAULT: '#000D42',
+          soft: '#4a5578',
+        },
+        paper: '#EEEEEE',
+        line: '#d4d8e2',
       },
       fontFamily: {
-        display: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        sans: ['"Public Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Albert Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Albert Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
     },
   },
