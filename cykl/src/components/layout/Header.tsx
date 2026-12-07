@@ -22,7 +22,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-brand-700 shadow-sm">
       <div className="container-page flex flex-wrap items-center gap-x-4 gap-y-2 py-3">
-        <Logo />
+        <Logo light />
         <div className="order-3 w-full lg:order-none lg:w-auto lg:flex-1">
           <SearchBar value={params.get('q') ?? ''} onSearch={handleSearch} />
         </div>
