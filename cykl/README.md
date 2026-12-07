@@ -24,7 +24,7 @@ Plataforma web que conecta pessoas por meio da doação de itens: quem tem algo 
 
 ```bash
 npm install
-cp .env.example .env        # preencha NEXT_PUBLIC_SUPABASE_URL e NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+cp .env.example .env        # preencha VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY
 npm run dev                 # http://localhost:5173
 ```
 
@@ -86,7 +86,7 @@ Estados do anúncio: `disponivel`, `reservado`, `indisponivel`, `concluido`. Est
 |---|---|---|
 | Unitários (Vitest) | `npm test` | Validação de formulários e tradução de erros |
 | Autorização e regras (SQL) | Colar `supabase/tests/authorization.sql` no SQL Editor | 14 cenários: permissões por coluna, RLS, estados, privacidade, histórico. Roda em transação com `ROLLBACK` |
-| Concorrência | `SUPABASE_URL=... SUPABASE_ANON_KEY=... node supabase/tests/concurrency.mjs` | Duas aprovações simultâneas no mesmo anúncio: só uma pode prevalecer |
+| Concorrência | `SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... node supabase/tests/concurrency.mjs` | Duas aprovações simultâneas no mesmo anúncio: só uma pode prevalecer |
 | Interface | Checklist manual abaixo | Navegação, formulários, estados vazios, responsividade |
 
 **Checklist manual:** visitante vê catálogo sem login · cadastro e login (credenciais corretas e erradas, e-mail repetido) · criar/editar/excluir anúncio · pesquisa por nome, categoria, cidade e bairro · catálogo vazio · solicitar item · tentar solicitar item próprio · aprovar/recusar · item reservado não aceita novos pedidos · cancelar pendente · confirmar recebimento · histórico · celular (≈375 px), tablet e desktop.

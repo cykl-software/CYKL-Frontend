@@ -1,11 +1,11 @@
 // CYKL · Teste de concorrência (RN018 / RNF015): duas aprovações simultâneas no mesmo anúncio.
 // Requer: migrações aplicadas, confirmação de e-mail DESATIVADA e `npm install` feito.
-// Uso: SUPABASE_URL=... SUPABASE_ANON_KEY=... node supabase/tests/concurrency.mjs
+// Uso: SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... node supabase/tests/concurrency.mjs
 import { createClient } from '@supabase/supabase-js';
 
-const url = process.env.SUPABASE_URL;
-const key = process.env.SUPABASE_ANON_KEY;
-if (!url || !key) { console.error('Defina SUPABASE_URL e SUPABASE_ANON_KEY.'); process.exit(1); }
+const url = process.env.VITE_SUPABASE_URL;
+const key = process.env.VITE_SUPABASE_ANON_KEY;
+if (!url || !key) { console.error('Defina SUPABASE_URL e VITE_SUPABASE_ANON_KEY.'); process.exit(1); }
 
 const run = Date.now();
 const password = 'Teste-' + run;

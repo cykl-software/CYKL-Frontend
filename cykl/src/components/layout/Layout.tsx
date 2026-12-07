@@ -11,7 +11,7 @@ export default function Layout() {
       {!isSupabaseConfigured && (
         <div className="container-page mt-4">
           <Alert kind="error">
-            Supabase não configurado. Copie <code>.env.example</code> para <code>.env</code>, preencha <code>NEXT_PUBLIC_SUPABASE_URL</code> e <code>NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY</code> com os valores reais do seu projeto e reinicie o servidor (<code>npm run dev</code>).
+            Supabase não configurado. Copie <code>.env.example</code> para <code>.env</code>, preencha <code>VITE_SUPABASE_URL</code> e <code>VITE_SUPABASE_ANON_KEY</code> com os valores reais do seu projeto e reinicie o servidor (<code>npm run dev</code>).
           </Alert>
         </div>
       )}
